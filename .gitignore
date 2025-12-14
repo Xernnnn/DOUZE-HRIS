@@ -1,0 +1,8 @@
+# Abaikan folder build dan dist (file exe besar)
+dist/
+build/
+*.pkg
+*.exe
+
+# Abaikan database (opsional, tapi disarankan)
+*.db
